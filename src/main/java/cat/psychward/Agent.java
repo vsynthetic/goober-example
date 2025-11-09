@@ -47,18 +47,6 @@ public class Agent {
             }
             return null;
         });
-        //System.out.println(Utility.retransformClass("ave"));
         System.out.println(Utility.retransformClass("net.minecraft.client.Minecraft"));
     }
-
-    /*public static int randomInt() {
-        long seed = System.currentTimeMillis();
-        seed = (0x41C64E6D * seed + 0x3039) & 0xFFFFFFFFL;
-        return (int)((seed >> 16) & 0x7FFF);
-    }
-
-    public static int randomInt(final int min, final int max) {
-        return min + randomInt() % (max - min + 1);
-    }*/
-
 }
